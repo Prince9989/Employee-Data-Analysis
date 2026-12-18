@@ -1,0 +1,6 @@
+company.db
+tempCodeRunnerFile.python
+__pycache__/
+*.pyc
+.venv/
+.env

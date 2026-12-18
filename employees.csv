@@ -1,0 +1,31 @@
+id,name,department,designation,salary,city,joining_date,experience_years,status,bonus
+1,Rahul Sharma,IT,Software Developer,35500,Noida,2025-04-05,1,Active,0
+2,Priya Singh,HR,HR Executive,86000,Bangalore,2018-01-01,8,Active,0
+3,Amit Verma,Finance,Accountant,52500,Gurugram,2023-01-18,3,Active,3000
+4,Neha Gupta,Sales,Sales Manager,80000,Bangalore,2018-10-09,8,Active,0
+5,Ravi Kumar,Operations,Operations Manager,43000,Mumbai,2024-03-07,2,Active,5000
+6,Anjali Mishra,IT,Software Developer,37500,Delhi,2025-06-28,1,Active,
+7,Vikash Yadav,HR,Recruiter,57500,Bangalore,2021-09-04,5,Inactive,10000
+8,Prince Kumar,Finance,Financial Analyst,40500,Mumbai,2025-10-07,1,Active,0
+9,Sneha Patel,Sales,Sales Executive,29000,Delhi,2026-04-28,0,Active,0
+10,Rohit Das,Operations,Operations Manager,71000,Mumbai,2020-03-12,6,Active,5000
+11,Pooja Roy,IT,Team Lead,48500,Delhi,2023-10-21,3,Active,3000
+12,Arjun Mehta,HR,HR Executive,79000,Bangalore,2018-07-09,8,Active,
+13,Kavita Jain,Finance,Accountant,82000,Delhi,2018-04-27,8,Active,0
+14,Deepak Sinha,Sales,Sales Manager,61500,Delhi,2021-04-19,5,Inactive,5000
+15,Simran Kaur,Operations,Operations Manager,50500,Bangalore,2023-03-09,3,Active,3000
+16,Manish Shah,IT,Team Lead,52500,Gurugram,2023-05-24,3,Active,10000
+17,Riya Sen,HR,Recruiter,67000,Noida,2020-09-16,6,Active,0
+18,Saurabh Pandey,Finance,Accountant,27000,Noida,2026-11-14,0,Active,
+19,Nisha Rao,Sales,Sales Manager,37500,Gurugram,2025-08-17,1,Active,5000
+20,Karan Joshi,Operations,Operations Executive,78000,Gurugram,2018-05-25,8,Active,5000
+21,Meera Nair,IT,QA Engineer,37500,Noida,2025-08-01,1,Inactive,5000
+22,Vivek Saxena,HR,HR Executive,85000,Delhi,2018-11-10,8,Active,3000
+23,Aditi Bose,Finance,Financial Analyst,40000,Gurugram,2024-09-01,2,Active,5000
+24,Varun Malik,Sales,Sales Executive,71500,Mumbai,2019-05-08,7,Active,
+25,Isha Kapoor,Operations,Operations Executive,34000,Delhi,2026-02-24,0,Active,10000
+26,Nitin Garg,IT,Team Lead,33500,Noida,2025-11-16,1,Active,3000
+27,Divya Reddy,HR,Recruiter,54000,Gurugram,2022-04-23,4,Active,5000
+28,Akash Dubey,Finance,Financial Analyst,71000,Gurugram,2020-08-04,6,Inactive,3000
+29,Swati Sahu,Sales,Sales Executive,49500,Delhi,2023-10-18,3,Active,3000
+30,Mohit Bansal,Operations,Operations Executive,45500,Delhi,2023-04-03,3,Active,

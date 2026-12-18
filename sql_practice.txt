@@ -1,0 +1,1102 @@
+Microsoft Windows [Version 10.0.26200.9457]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\pr886\OneDrive\Desktop\csv file> select * from employees;
+'select' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\pr886\OneDrive\Desktop\csv file> python sql_querry.py
+Database connected successfully!
+
+Enter SQL Query: SELECT * from employees;
+ id           name department          designation  salary      city joining_date  experience_years   status   bonus
+  1   Rahul Sharma         IT   Software Developer   35500     Noida   2025-04-05                 1   Active     0.0
+  2    Priya Singh         HR         HR Executive   86000 Bangalore   2018-01-01                 8   Active     0.0
+  3     Amit Verma    Finance           Accountant   52500  Gurugram   2023-01-18                 3   Active  3000.0
+  4     Neha Gupta      Sales        Sales Manager   80000 Bangalore   2018-10-09                 8   Active     0.0
+  5     Ravi Kumar Operations   Operations Manager   43000    Mumbai   2024-03-07                 2   Active  5000.0
+  6  Anjali Mishra         IT   Software Developer   37500     Delhi   2025-06-28                 1   Active     NaN
+  7   Vikash Yadav         HR            Recruiter   57500 Bangalore   2021-09-04                 5 Inactive 10000.0
+  8   Prince Kumar    Finance    Financial Analyst   40500    Mumbai   2025-10-07                 1   Active     0.0
+  9    Sneha Patel      Sales      Sales Executive   29000     Delhi   2026-04-28                 0   Active     0.0
+ 10      Rohit Das Operations   Operations Manager   71000    Mumbai   2020-03-12                 6   Active  5000.0
+ 11      Pooja Roy         IT            Team Lead   48500     Delhi   2023-10-21                 3   Active  3000.0
+ 12    Arjun Mehta         HR         HR Executive   79000 Bangalore   2018-07-09                 8   Active     NaN
+ 13    Kavita Jain    Finance           Accountant   82000     Delhi   2018-04-27                 8   Active     0.0
+ 14   Deepak Sinha      Sales        Sales Manager   61500     Delhi   2021-04-19                 5 Inactive  5000.0
+ 15    Simran Kaur Operations   Operations Manager   50500 Bangalore   2023-03-09                 3   Active  3000.0
+ 16    Manish Shah         IT            Team Lead   52500  Gurugram   2023-05-24                 3   Active 10000.0
+ 17       Riya Sen         HR            Recruiter   67000     Noida   2020-09-16                 6   Active     0.0
+ 18 Saurabh Pandey    Finance           Accountant   27000     Noida   2026-11-14                 0   Active     NaN
+ 19      Nisha Rao      Sales        Sales Manager   37500  Gurugram   2025-08-17                 1   Active  5000.0
+ 20    Karan Joshi Operations Operations Executive   78000  Gurugram   2018-05-25                 8   Active  5000.0
+ 21     Meera Nair         IT          QA Engineer   37500     Noida   2025-08-01                 1 Inactive  5000.0
+ 22   Vivek Saxena         HR         HR Executive   85000     Delhi   2018-11-10                 8   Active  3000.0
+ 23     Aditi Bose    Finance    Financial Analyst   40000  Gurugram   2024-09-01                 2   Active  5000.0
+ 24    Varun Malik      Sales      Sales Executive   71500    Mumbai   2019-05-08                 7   Active     NaN
+ 25    Isha Kapoor Operations Operations Executive   34000     Delhi   2026-02-24                 0   Active 10000.0
+ 26     Nitin Garg         IT            Team Lead   33500     Noida   2025-11-16                 1   Active  3000.0
+ 27    Divya Reddy         HR            Recruiter   54000  Gurugram   2022-04-23                 4   Active  5000.0
+ 28    Akash Dubey    Finance    Financial Analyst   71000  Gurugram   2020-08-04                 6 Inactive  3000.0
+ 29     Swati Sahu      Sales      Sales Executive   49500     Delhi   2023-10-18                 3   Active  3000.0
+ 30   Mohit Bansal Operations Operations Executive   45500     Delhi   2023-04-03                 3   Active     NaN
+
+Enter SQL Query: SELECT id, name, designation FROM employees;
+ id           name          designation
+  1   Rahul Sharma   Software Developer
+  2    Priya Singh         HR Executive
+  3     Amit Verma           Accountant
+  4     Neha Gupta        Sales Manager
+  5     Ravi Kumar   Operations Manager
+  6  Anjali Mishra   Software Developer
+  7   Vikash Yadav            Recruiter
+  8   Prince Kumar    Financial Analyst
+  9    Sneha Patel      Sales Executive
+ 10      Rohit Das   Operations Manager
+ 11      Pooja Roy            Team Lead
+ 12    Arjun Mehta         HR Executive
+ 13    Kavita Jain           Accountant
+ 14   Deepak Sinha        Sales Manager
+ 15    Simran Kaur   Operations Manager
+ 16    Manish Shah            Team Lead
+ 17       Riya Sen            Recruiter
+ 18 Saurabh Pandey           Accountant
+ 19      Nisha Rao        Sales Manager
+ 20    Karan Joshi Operations Executive
+ 21     Meera Nair          QA Engineer
+ 22   Vivek Saxena         HR Executive
+ 23     Aditi Bose    Financial Analyst
+ 24    Varun Malik      Sales Executive
+ 25    Isha Kapoor Operations Executive
+ 26     Nitin Garg            Team Lead
+ 27    Divya Reddy            Recruiter
+ 28    Akash Dubey    Financial Analyst
+ 29     Swati Sahu      Sales Executive
+ 30   Mohit Bansal Operations Executive
+
+Enter SQL Query: SELECT id, name, designation FROM employees;
+ id           name          designation
+  1   Rahul Sharma   Software Developer
+  2    Priya Singh         HR Executive
+  3     Amit Verma           Accountant
+  4     Neha Gupta        Sales Manager
+  5     Ravi Kumar   Operations Manager
+  6  Anjali Mishra   Software Developer
+  7   Vikash Yadav            Recruiter
+  8   Prince Kumar    Financial Analyst
+  9    Sneha Patel      Sales Executive
+ 10      Rohit Das   Operations Manager
+ 11      Pooja Roy            Team Lead
+ 12    Arjun Mehta         HR Executive
+ 13    Kavita Jain           Accountant
+ 14   Deepak Sinha        Sales Manager
+ 15    Simran Kaur   Operations Manager
+ 16    Manish Shah            Team Lead
+ 17       Riya Sen            Recruiter
+ 18 Saurabh Pandey           Accountant
+ 19      Nisha Rao        Sales Manager
+ 20    Karan Joshi Operations Executive
+ 21     Meera Nair          QA Engineer
+ 22   Vivek Saxena         HR Executive
+ 23     Aditi Bose    Financial Analyst
+ 24    Varun Malik      Sales Executive
+ 25    Isha Kapoor Operations Executive
+ 26     Nitin Garg            Team Lead
+ 27    Divya Reddy            Recruiter
+ 28    Akash Dubey    Financial Analyst
+ 29     Swati Sahu      Sales Executive
+ 30   Mohit Bansal Operations Executive
+
+Enter SQL Query: SELECT name, salary FROM employees;
+          name  salary
+  Rahul Sharma   35500
+   Priya Singh   86000
+    Amit Verma   52500
+    Neha Gupta   80000
+    Ravi Kumar   43000
+ Anjali Mishra   37500
+  Vikash Yadav   57500
+  Prince Kumar   40500
+   Sneha Patel   29000
+     Rohit Das   71000
+     Pooja Roy   48500
+   Arjun Mehta   79000
+   Kavita Jain   82000
+  Deepak Sinha   61500
+   Simran Kaur   50500
+   Manish Shah   52500
+      Riya Sen   67000
+Saurabh Pandey   27000
+     Nisha Rao   37500
+   Karan Joshi   78000
+    Meera Nair   37500
+  Vivek Saxena   85000
+    Aditi Bose   40000
+   Varun Malik   71500
+   Isha Kapoor   34000
+    Nitin Garg   33500
+   Divya Reddy   54000
+   Akash Dubey   71000
+    Swati Sahu   49500
+  Mohit Bansal   45500
+
+Enter SQL Query: SELECT * FROM employees WHERE department = 'IT';
+ id          name department        designation  salary     city joining_date  experience_years   status   bonus
+  1  Rahul Sharma         IT Software Developer   35500    Noida   2025-04-05                 1   Active     0.0
+  6 Anjali Mishra         IT Software Developer   37500    Delhi   2025-06-28                 1   Active     NaN
+ 11     Pooja Roy         IT          Team Lead   48500    Delhi   2023-10-21                 3   Active  3000.0
+ 16   Manish Shah         IT          Team Lead   52500 Gurugram   2023-05-24                 3   Active 10000.0
+ 21    Meera Nair         IT        QA Engineer   37500    Noida   2025-08-01                 1 Inactive  5000.0
+ 26    Nitin Garg         IT          Team Lead   33500    Noida   2025-11-16                 1   Active  3000.0
+
+Enter SQL Query: SELECT * FROM employees WHERE salary > 50000;
+ id         name department          designation  salary      city joining_date  experience_years   status   bonus
+  2  Priya Singh         HR         HR Executive   86000 Bangalore   2018-01-01                 8   Active     0.0
+  3   Amit Verma    Finance           Accountant   52500  Gurugram   2023-01-18                 3   Active  3000.0
+  4   Neha Gupta      Sales        Sales Manager   80000 Bangalore   2018-10-09                 8   Active     0.0
+  7 Vikash Yadav         HR            Recruiter   57500 Bangalore   2021-09-04                 5 Inactive 10000.0
+ 10    Rohit Das Operations   Operations Manager   71000    Mumbai   2020-03-12                 6   Active  5000.0
+ 12  Arjun Mehta         HR         HR Executive   79000 Bangalore   2018-07-09                 8   Active     NaN
+ 13  Kavita Jain    Finance           Accountant   82000     Delhi   2018-04-27                 8   Active     0.0
+ 14 Deepak Sinha      Sales        Sales Manager   61500     Delhi   2021-04-19                 5 Inactive  5000.0
+ 15  Simran Kaur Operations   Operations Manager   50500 Bangalore   2023-03-09                 3   Active  3000.0
+ 16  Manish Shah         IT            Team Lead   52500  Gurugram   2023-05-24                 3   Active 10000.0
+ 17     Riya Sen         HR            Recruiter   67000     Noida   2020-09-16                 6   Active     0.0
+ 20  Karan Joshi Operations Operations Executive   78000  Gurugram   2018-05-25                 8   Active  5000.0
+ 22 Vivek Saxena         HR         HR Executive   85000     Delhi   2018-11-10                 8   Active  3000.0
+ 24  Varun Malik      Sales      Sales Executive   71500    Mumbai   2019-05-08                 7   Active     NaN
+ 27  Divya Reddy         HR            Recruiter   54000  Gurugram   2022-04-23                 4   Active  5000.0
+ 28  Akash Dubey    Finance    Financial Analyst   71000  Gurugram   2020-08-04                 6 Inactive  3000.0
+
+Enter SQL Query: SELECT * FROM employees WHERE status = 'Active';
+ id           name department          designation  salary      city joining_date  experience_years status   bonus
+  1   Rahul Sharma         IT   Software Developer   35500     Noida   2025-04-05                 1 Active     0.0
+  2    Priya Singh         HR         HR Executive   86000 Bangalore   2018-01-01                 8 Active     0.0
+  3     Amit Verma    Finance           Accountant   52500  Gurugram   2023-01-18                 3 Active  3000.0
+  4     Neha Gupta      Sales        Sales Manager   80000 Bangalore   2018-10-09                 8 Active     0.0
+  5     Ravi Kumar Operations   Operations Manager   43000    Mumbai   2024-03-07                 2 Active  5000.0
+  6  Anjali Mishra         IT   Software Developer   37500     Delhi   2025-06-28                 1 Active     NaN
+  8   Prince Kumar    Finance    Financial Analyst   40500    Mumbai   2025-10-07                 1 Active     0.0
+  9    Sneha Patel      Sales      Sales Executive   29000     Delhi   2026-04-28                 0 Active     0.0
+ 10      Rohit Das Operations   Operations Manager   71000    Mumbai   2020-03-12                 6 Active  5000.0
+ 11      Pooja Roy         IT            Team Lead   48500     Delhi   2023-10-21                 3 Active  3000.0
+ 12    Arjun Mehta         HR         HR Executive   79000 Bangalore   2018-07-09                 8 Active     NaN
+ 13    Kavita Jain    Finance           Accountant   82000     Delhi   2018-04-27                 8 Active     0.0
+ 15    Simran Kaur Operations   Operations Manager   50500 Bangalore   2023-03-09                 3 Active  3000.0
+ 16    Manish Shah         IT            Team Lead   52500  Gurugram   2023-05-24                 3 Active 10000.0
+ 17       Riya Sen         HR            Recruiter   67000     Noida   2020-09-16                 6 Active     0.0
+ 18 Saurabh Pandey    Finance           Accountant   27000     Noida   2026-11-14                 0 Active     NaN
+ 19      Nisha Rao      Sales        Sales Manager   37500  Gurugram   2025-08-17                 1 Active  5000.0
+ 20    Karan Joshi Operations Operations Executive   78000  Gurugram   2018-05-25                 8 Active  5000.0
+ 22   Vivek Saxena         HR         HR Executive   85000     Delhi   2018-11-10                 8 Active  3000.0
+ 23     Aditi Bose    Finance    Financial Analyst   40000  Gurugram   2024-09-01                 2 Active  5000.0
+ 24    Varun Malik      Sales      Sales Executive   71500    Mumbai   2019-05-08                 7 Active     NaN
+ 25    Isha Kapoor Operations Operations Executive   34000     Delhi   2026-02-24                 0 Active 10000.0
+ 26     Nitin Garg         IT            Team Lead   33500     Noida   2025-11-16                 1 Active  3000.0
+ 27    Divya Reddy         HR            Recruiter   54000  Gurugram   2022-04-23                 4 Active  5000.0
+ 29     Swati Sahu      Sales      Sales Executive   49500     Delhi   2023-10-18                 3 Active  3000.0
+ 30   Mohit Bansal Operations Operations Executive   45500     Delhi   2023-04-03                 3 Active     NaN
+
+Enter SQL Query: SELECT * FROM employees WHERE department = 'IT' AND salary > 30000;
+ id          name department        designation  salary     city joining_date  experience_years   status   bonus
+  1  Rahul Sharma         IT Software Developer   35500    Noida   2025-04-05                 1   Active     0.0
+  6 Anjali Mishra         IT Software Developer   37500    Delhi   2025-06-28                 1   Active     NaN
+ 11     Pooja Roy         IT          Team Lead   48500    Delhi   2023-10-21                 3   Active  3000.0
+ 16   Manish Shah         IT          Team Lead   52500 Gurugram   2023-05-24                 3   Active 10000.0
+ 21    Meera Nair         IT        QA Engineer   37500    Noida   2025-08-01                 1 Inactive  5000.0
+ 26    Nitin Garg         IT          Team Lead   33500    Noida   2025-11-16                 1   Active  3000.0
+
+Enter SQL Query: SELECT * FROM employees WHERE city = 'Delhi' OR city = 'Noida';
+ id           name department          designation  salary  city joining_date  experience_years   status   bonus
+  1   Rahul Sharma         IT   Software Developer   35500 Noida   2025-04-05                 1   Active     0.0
+  6  Anjali Mishra         IT   Software Developer   37500 Delhi   2025-06-28                 1   Active     NaN
+  9    Sneha Patel      Sales      Sales Executive   29000 Delhi   2026-04-28                 0   Active     0.0
+ 11      Pooja Roy         IT            Team Lead   48500 Delhi   2023-10-21                 3   Active  3000.0
+ 13    Kavita Jain    Finance           Accountant   82000 Delhi   2018-04-27                 8   Active     0.0
+ 14   Deepak Sinha      Sales        Sales Manager   61500 Delhi   2021-04-19                 5 Inactive  5000.0
+ 17       Riya Sen         HR            Recruiter   67000 Noida   2020-09-16                 6   Active     0.0
+ 18 Saurabh Pandey    Finance           Accountant   27000 Noida   2026-11-14                 0   Active     NaN
+ 21     Meera Nair         IT          QA Engineer   37500 Noida   2025-08-01                 1 Inactive  5000.0
+ 22   Vivek Saxena         HR         HR Executive   85000 Delhi   2018-11-10                 8   Active  3000.0
+ 25    Isha Kapoor Operations Operations Executive   34000 Delhi   2026-02-24                 0   Active 10000.0
+ 26     Nitin Garg         IT            Team Lead   33500 Noida   2025-11-16                 1   Active  3000.0
+ 29     Swati Sahu      Sales      Sales Executive   49500 Delhi   2023-10-18                 3   Active  3000.0
+ 30   Mohit Bansal Operations Operations Executive   45500 Delhi   2023-04-03                 3   Active     NaN
+
+Enter SQL Query: SELECT * FROM employees WHERE NOT department = 'HR';
+ id           name department          designation  salary      city joining_date  experience_years   status   bonus
+  1   Rahul Sharma         IT   Software Developer   35500     Noida   2025-04-05                 1   Active     0.0
+  3     Amit Verma    Finance           Accountant   52500  Gurugram   2023-01-18                 3   Active  3000.0
+  4     Neha Gupta      Sales        Sales Manager   80000 Bangalore   2018-10-09                 8   Active     0.0
+  5     Ravi Kumar Operations   Operations Manager   43000    Mumbai   2024-03-07                 2   Active  5000.0
+  6  Anjali Mishra         IT   Software Developer   37500     Delhi   2025-06-28                 1   Active     NaN
+  8   Prince Kumar    Finance    Financial Analyst   40500    Mumbai   2025-10-07                 1   Active     0.0
+  9    Sneha Patel      Sales      Sales Executive   29000     Delhi   2026-04-28                 0   Active     0.0
+ 10      Rohit Das Operations   Operations Manager   71000    Mumbai   2020-03-12                 6   Active  5000.0
+ 11      Pooja Roy         IT            Team Lead   48500     Delhi   2023-10-21                 3   Active  3000.0
+ 13    Kavita Jain    Finance           Accountant   82000     Delhi   2018-04-27                 8   Active     0.0
+ 14   Deepak Sinha      Sales        Sales Manager   61500     Delhi   2021-04-19                 5 Inactive  5000.0
+ 15    Simran Kaur Operations   Operations Manager   50500 Bangalore   2023-03-09                 3   Active  3000.0
+ 16    Manish Shah         IT            Team Lead   52500  Gurugram   2023-05-24                 3   Active 10000.0
+ 18 Saurabh Pandey    Finance           Accountant   27000     Noida   2026-11-14                 0   Active     NaN
+ 19      Nisha Rao      Sales        Sales Manager   37500  Gurugram   2025-08-17                 1   Active  5000.0
+ 20    Karan Joshi Operations Operations Executive   78000  Gurugram   2018-05-25                 8   Active  5000.0
+ 21     Meera Nair         IT          QA Engineer   37500     Noida   2025-08-01                 1 Inactive  5000.0
+ 23     Aditi Bose    Finance    Financial Analyst   40000  Gurugram   2024-09-01                 2   Active  5000.0
+ 24    Varun Malik      Sales      Sales Executive   71500    Mumbai   2019-05-08                 7   Active     NaN
+ 25    Isha Kapoor Operations Operations Executive   34000     Delhi   2026-02-24                 0   Active 10000.0
+ 26     Nitin Garg         IT            Team Lead   33500     Noida   2025-11-16                 1   Active  3000.0
+ 28    Akash Dubey    Finance    Financial Analyst   71000  Gurugram   2020-08-04                 6 Inactive  3000.0
+ 29     Swati Sahu      Sales      Sales Executive   49500     Delhi   2023-10-18                 3   Active  3000.0
+ 30   Mohit Bansal Operations Operations Executive   45500     Delhi   2023-04-03                 3   Active     NaN
+
+Enter SQL Query: SELECT name, salary FROM employees ORDER BY salary ASC;
+          name  salary
+Saurabh Pandey   27000
+   Sneha Patel   29000
+    Nitin Garg   33500
+   Isha Kapoor   34000
+  Rahul Sharma   35500
+ Anjali Mishra   37500
+     Nisha Rao   37500
+    Meera Nair   37500
+    Aditi Bose   40000
+  Prince Kumar   40500
+    Ravi Kumar   43000
+  Mohit Bansal   45500
+     Pooja Roy   48500
+    Swati Sahu   49500
+   Simran Kaur   50500
+    Amit Verma   52500
+   Manish Shah   52500
+   Divya Reddy   54000
+  Vikash Yadav   57500
+  Deepak Sinha   61500
+      Riya Sen   67000
+     Rohit Das   71000
+   Akash Dubey   71000
+   Varun Malik   71500
+   Karan Joshi   78000
+   Arjun Mehta   79000
+    Neha Gupta   80000
+   Kavita Jain   82000
+  Vivek Saxena   85000
+   Priya Singh   86000
+
+Enter SQL Query: SELECT name, salary FROM employees ORDER BY salary DESC;
+          name  salary
+   Priya Singh   86000
+  Vivek Saxena   85000
+   Kavita Jain   82000
+    Neha Gupta   80000
+   Arjun Mehta   79000
+   Karan Joshi   78000
+   Varun Malik   71500
+     Rohit Das   71000
+   Akash Dubey   71000
+      Riya Sen   67000
+  Deepak Sinha   61500
+  Vikash Yadav   57500
+   Divya Reddy   54000
+    Amit Verma   52500
+   Manish Shah   52500
+   Simran Kaur   50500
+    Swati Sahu   49500
+     Pooja Roy   48500
+  Mohit Bansal   45500
+    Ravi Kumar   43000
+  Prince Kumar   40500
+    Aditi Bose   40000
+ Anjali Mishra   37500
+     Nisha Rao   37500
+    Meera Nair   37500
+  Rahul Sharma   35500
+   Isha Kapoor   34000
+    Nitin Garg   33500
+   Sneha Patel   29000
+Saurabh Pandey   27000
+
+Enter SQL Query: SELECT name FROM employees ORDER BY name ASC;
+          name
+    Aditi Bose
+   Akash Dubey
+    Amit Verma
+ Anjali Mishra
+   Arjun Mehta
+  Deepak Sinha
+   Divya Reddy
+   Isha Kapoor
+   Karan Joshi
+   Kavita Jain
+   Manish Shah
+    Meera Nair
+  Mohit Bansal
+    Neha Gupta
+     Nisha Rao
+    Nitin Garg
+     Pooja Roy
+  Prince Kumar
+   Priya Singh
+  Rahul Sharma
+    Ravi Kumar
+      Riya Sen
+     Rohit Das
+Saurabh Pandey
+   Simran Kaur
+   Sneha Patel
+    Swati Sahu
+   Varun Malik
+  Vikash Yadav
+  Vivek Saxena
+
+Enter SQL Query: SELECT name, salary FROM employees ORDER BY salary DESC LIMIT 5;
+        name  salary
+ Priya Singh   86000
+Vivek Saxena   85000
+ Kavita Jain   82000
+  Neha Gupta   80000
+ Arjun Mehta   79000
+
+Enter SQL Query: SELECT name, salary FROM employees ORDER BY salary ASC LIMIT 3;
+          name  salary
+Saurabh Pandey   27000
+   Sneha Patel   29000
+    Nitin Garg   33500
+
+Enter SQL Query: SELECT DISTINCT department FROM employees;
+department
+        IT
+        HR
+   Finance
+     Sales
+Operations
+
+Enter SQL Query: SELECT DISTINCT department FROM employees;
+department
+        IT
+        HR
+   Finance
+     Sales
+Operations
+
+Enter SQL Query: SELECT DISTINCT city FROM employees;
+     city
+    Noida
+Bangalore
+ Gurugram
+   Mumbai
+    Delhi
+
+Enter SQL Query: SELECT * FROM employees WHERE name LIKE 'A%';
+ id          name department        designation  salary      city joining_date  experience_years   status  bonus
+  3    Amit Verma    Finance         Accountant   52500  Gurugram   2023-01-18                 3   Active 3000.0
+  6 Anjali Mishra         IT Software Developer   37500     Delhi   2025-06-28                 1   Active    NaN
+ 12   Arjun Mehta         HR       HR Executive   79000 Bangalore   2018-07-09                 8   Active    NaN
+ 23    Aditi Bose    Finance  Financial Analyst   40000  Gurugram   2024-09-01                 2   Active 5000.0
+ 28   Akash Dubey    Finance  Financial Analyst   71000  Gurugram   2020-08-04                 6 Inactive 3000.0
+
+Enter SQL Query: SELECT * FROM employees WHERE name LIKE '%a';
+ id          name department        designation  salary      city joining_date  experience_years   status  bonus
+  1  Rahul Sharma         IT Software Developer   35500     Noida   2025-04-05                 1   Active    0.0
+  3    Amit Verma    Finance         Accountant   52500  Gurugram   2023-01-18                 3   Active 3000.0
+  4    Neha Gupta      Sales      Sales Manager   80000 Bangalore   2018-10-09                 8   Active    0.0
+  6 Anjali Mishra         IT Software Developer   37500     Delhi   2025-06-28                 1   Active    NaN
+ 12   Arjun Mehta         HR       HR Executive   79000 Bangalore   2018-07-09                 8   Active    NaN
+ 14  Deepak Sinha      Sales      Sales Manager   61500     Delhi   2021-04-19                 5 Inactive 5000.0
+ 22  Vivek Saxena         HR       HR Executive   85000     Delhi   2018-11-10                 8   Active 3000.0
+
+Enter SQL Query: SELECT * FROM employees WHERE name LIKE '%Kumar%';
+ id         name department        designation  salary   city joining_date  experience_years status  bonus
+  5   Ravi Kumar Operations Operations Manager   43000 Mumbai   2024-03-07                 2 Active 5000.0
+  8 Prince Kumar    Finance  Financial Analyst   40500 Mumbai   2025-10-07                 1 Active    0.0
+
+Enter SQL Query: SELECT name, salary FROM employees WHERE salary BETWEEN 30000 AND 60000;
+         name  salary
+ Rahul Sharma   35500
+   Amit Verma   52500
+   Ravi Kumar   43000
+Anjali Mishra   37500
+ Vikash Yadav   57500
+ Prince Kumar   40500
+    Pooja Roy   48500
+  Simran Kaur   50500
+  Manish Shah   52500
+    Nisha Rao   37500
+   Meera Nair   37500
+   Aditi Bose   40000
+  Isha Kapoor   34000
+   Nitin Garg   33500
+  Divya Reddy   54000
+   Swati Sahu   49500
+ Mohit Bansal   45500
+
+Enter SQL Query:
+Error: 'NoneType' object is not iterable
+
+Enter SQL Query: SELECT * FROM employees WHERE experience_years BETWEEN 2 AND 5;
+ id         name department          designation  salary      city joining_date  experience_years   status   bonus
+  3   Amit Verma    Finance           Accountant   52500  Gurugram   2023-01-18                 3   Active  3000.0
+  5   Ravi Kumar Operations   Operations Manager   43000    Mumbai   2024-03-07                 2   Active  5000.0
+  7 Vikash Yadav         HR            Recruiter   57500 Bangalore   2021-09-04                 5 Inactive 10000.0
+ 11    Pooja Roy         IT            Team Lead   48500     Delhi   2023-10-21                 3   Active  3000.0
+ 14 Deepak Sinha      Sales        Sales Manager   61500     Delhi   2021-04-19                 5 Inactive  5000.0
+ 15  Simran Kaur Operations   Operations Manager   50500 Bangalore   2023-03-09                 3   Active  3000.0
+ 16  Manish Shah         IT            Team Lead   52500  Gurugram   2023-05-24                 3   Active 10000.0
+ 23   Aditi Bose    Finance    Financial Analyst   40000  Gurugram   2024-09-01                 2   Active  5000.0
+ 27  Divya Reddy         HR            Recruiter   54000  Gurugram   2022-04-23                 4   Active  5000.0
+ 29   Swati Sahu      Sales      Sales Executive   49500     Delhi   2023-10-18                 3   Active  3000.0
+ 30 Mohit Bansal Operations Operations Executive   45500     Delhi   2023-04-03                 3   Active     NaN
+
+Enter SQL Query: SELECT * FROM employees WHERE department IN ('IT', 'HR', 'Finance');
+ id           name department        designation  salary      city joining_date  experience_years   status   bonus
+  1   Rahul Sharma         IT Software Developer   35500     Noida   2025-04-05                 1   Active     0.0
+  2    Priya Singh         HR       HR Executive   86000 Bangalore   2018-01-01                 8   Active     0.0
+  3     Amit Verma    Finance         Accountant   52500  Gurugram   2023-01-18                 3   Active  3000.0
+  6  Anjali Mishra         IT Software Developer   37500     Delhi   2025-06-28                 1   Active     NaN
+  7   Vikash Yadav         HR          Recruiter   57500 Bangalore   2021-09-04                 5 Inactive 10000.0
+  8   Prince Kumar    Finance  Financial Analyst   40500    Mumbai   2025-10-07                 1   Active     0.0
+ 11      Pooja Roy         IT          Team Lead   48500     Delhi   2023-10-21                 3   Active  3000.0
+ 12    Arjun Mehta         HR       HR Executive   79000 Bangalore   2018-07-09                 8   Active     NaN
+ 13    Kavita Jain    Finance         Accountant   82000     Delhi   2018-04-27                 8   Active     0.0
+ 16    Manish Shah         IT          Team Lead   52500  Gurugram   2023-05-24                 3   Active 10000.0
+ 17       Riya Sen         HR          Recruiter   67000     Noida   2020-09-16                 6   Active     0.0
+ 18 Saurabh Pandey    Finance         Accountant   27000     Noida   2026-11-14                 0   Active     NaN
+ 21     Meera Nair         IT        QA Engineer   37500     Noida   2025-08-01                 1 Inactive  5000.0
+ 22   Vivek Saxena         HR       HR Executive   85000     Delhi   2018-11-10                 8   Active  3000.0
+ 23     Aditi Bose    Finance  Financial Analyst   40000  Gurugram   2024-09-01                 2   Active  5000.0
+ 26     Nitin Garg         IT          Team Lead   33500     Noida   2025-11-16                 1   Active  3000.0
+ 27    Divya Reddy         HR          Recruiter   54000  Gurugram   2022-04-23                 4   Active  5000.0
+ 28    Akash Dubey    Finance  Financial Analyst   71000  Gurugram   2020-08-04                 6 Inactive  3000.0
+
+Enter SQL Query: SELECT name, bonus FROM employees WHERE bonus IS NULL;
+          name bonus
+ Anjali Mishra  None
+   Arjun Mehta  None
+Saurabh Pandey  None
+   Varun Malik  None
+  Mohit Bansal  None
+
+Enter SQL Query: SELECT name, bonus FROM employees WHERE bonus IS NOT NULL;
+        name   bonus
+Rahul Sharma     0.0
+ Priya Singh     0.0
+  Amit Verma  3000.0
+  Neha Gupta     0.0
+  Ravi Kumar  5000.0
+Vikash Yadav 10000.0
+Prince Kumar     0.0
+ Sneha Patel     0.0
+   Rohit Das  5000.0
+   Pooja Roy  3000.0
+ Kavita Jain     0.0
+Deepak Sinha  5000.0
+ Simran Kaur  3000.0
+ Manish Shah 10000.0
+    Riya Sen     0.0
+   Nisha Rao  5000.0
+ Karan Joshi  5000.0
+  Meera Nair  5000.0
+Vivek Saxena  3000.0
+  Aditi Bose  5000.0
+ Isha Kapoor 10000.0
+  Nitin Garg  3000.0
+ Divya Reddy  5000.0
+ Akash Dubey  3000.0
+  Swati Sahu  3000.0
+
+Enter SQL Query: SELECT COUNT(*) FROM employees;
+ COUNT(*)
+       30
+
+Enter SQL Query: SELECT SUM(salary) FROM employees;
+ SUM(salary)
+     1637500
+
+Enter SQL Query: SELECT AVG(salary) FROM employees;
+ AVG(salary)
+54583.333333
+
+Enter SQL Query: SELECT MAX(salary) FROM employees;
+ MAX(salary)
+       86000
+
+Enter SQL Query: SELECT MIN(salary) FROM employees;
+ MIN(salary)
+       27000
+
+Enter SQL Query: SELECT COUNT(*) AS total_employees, SUM(salary) AS total_salary, AVG(salary) AS average_salary, MAX(salary) AS highest_salary, MIN(salary) AS lowest_salary FROM employees;
+ total_employees  total_salary  average_salary  highest_salary  lowest_salary
+              30       1637500    54583.333333           86000          27000
+
+Enter SQL Query: SELECT department, COUNT(*) AS total_employees FROM employees GROUP BY department;
+department  total_employees
+   Finance                6
+        HR                6
+        IT                6
+Operations                6
+     Sales                6
+
+Enter SQL Query: SELECT department, AVG(salary) AS average_salary FROM employees GROUP BY department;
+department  average_salary
+   Finance    52166.666667
+        HR    71416.666667
+        IT    40833.333333
+Operations    53666.666667
+     Sales    54833.333333
+
+Enter SQL Query: SELECT city, COUNT(*) AS total_employees FROM employees GROUP BY city;
+     city  total_employees
+Bangalore                5
+    Delhi                9
+ Gurugram                7
+   Mumbai                4
+    Noida                5
+
+Enter SQL Query: SELECT department, COUNT(*) AS total FROM employees GROUP BY department HAVING COUNT(*) > 3;
+department  total
+   Finance      6
+        HR      6
+        IT      6
+Operations      6
+     Sales      6
+
+Enter SQL Query: SELECT department, AVG(salary) AS average_salary FROM employees GROUP BY department HAVING AVG(salary) > 50000;
+department  average_salary
+   Finance    52166.666667
+        HR    71416.666667
+Operations    53666.666667
+     Sales    54833.333333
+
+Enter SQL Query: SELECT a.name, b.name AS colleague, a.department FROM employees a JOIN employees b ON a.department = b.department AND a.id < b.id;
+          name      colleague department
+  Rahul Sharma  Anjali Mishra         IT
+  Rahul Sharma      Pooja Roy         IT
+  Rahul Sharma    Manish Shah         IT
+  Rahul Sharma     Meera Nair         IT
+  Rahul Sharma     Nitin Garg         IT
+   Priya Singh   Vikash Yadav         HR
+   Priya Singh    Arjun Mehta         HR
+   Priya Singh       Riya Sen         HR
+   Priya Singh   Vivek Saxena         HR
+   Priya Singh    Divya Reddy         HR
+    Amit Verma   Prince Kumar    Finance
+    Amit Verma    Kavita Jain    Finance
+    Amit Verma Saurabh Pandey    Finance
+    Amit Verma     Aditi Bose    Finance
+    Amit Verma    Akash Dubey    Finance
+    Neha Gupta    Sneha Patel      Sales
+    Neha Gupta   Deepak Sinha      Sales
+    Neha Gupta      Nisha Rao      Sales
+    Neha Gupta    Varun Malik      Sales
+    Neha Gupta     Swati Sahu      Sales
+    Ravi Kumar      Rohit Das Operations
+    Ravi Kumar    Simran Kaur Operations
+    Ravi Kumar    Karan Joshi Operations
+    Ravi Kumar    Isha Kapoor Operations
+    Ravi Kumar   Mohit Bansal Operations
+ Anjali Mishra      Pooja Roy         IT
+ Anjali Mishra    Manish Shah         IT
+ Anjali Mishra     Meera Nair         IT
+ Anjali Mishra     Nitin Garg         IT
+  Vikash Yadav    Arjun Mehta         HR
+  Vikash Yadav       Riya Sen         HR
+  Vikash Yadav   Vivek Saxena         HR
+  Vikash Yadav    Divya Reddy         HR
+  Prince Kumar    Kavita Jain    Finance
+  Prince Kumar Saurabh Pandey    Finance
+  Prince Kumar     Aditi Bose    Finance
+  Prince Kumar    Akash Dubey    Finance
+   Sneha Patel   Deepak Sinha      Sales
+   Sneha Patel      Nisha Rao      Sales
+   Sneha Patel    Varun Malik      Sales
+   Sneha Patel     Swati Sahu      Sales
+     Rohit Das    Simran Kaur Operations
+     Rohit Das    Karan Joshi Operations
+     Rohit Das    Isha Kapoor Operations
+     Rohit Das   Mohit Bansal Operations
+     Pooja Roy    Manish Shah         IT
+     Pooja Roy     Meera Nair         IT
+     Pooja Roy     Nitin Garg         IT
+   Arjun Mehta       Riya Sen         HR
+   Arjun Mehta   Vivek Saxena         HR
+   Arjun Mehta    Divya Reddy         HR
+   Kavita Jain Saurabh Pandey    Finance
+   Kavita Jain     Aditi Bose    Finance
+   Kavita Jain    Akash Dubey    Finance
+  Deepak Sinha      Nisha Rao      Sales
+  Deepak Sinha    Varun Malik      Sales
+  Deepak Sinha     Swati Sahu      Sales
+   Simran Kaur    Karan Joshi Operations
+   Simran Kaur    Isha Kapoor Operations
+   Simran Kaur   Mohit Bansal Operations
+   Manish Shah     Meera Nair         IT
+   Manish Shah     Nitin Garg         IT
+      Riya Sen   Vivek Saxena         HR
+      Riya Sen    Divya Reddy         HR
+Saurabh Pandey     Aditi Bose    Finance
+Saurabh Pandey    Akash Dubey    Finance
+     Nisha Rao    Varun Malik      Sales
+     Nisha Rao     Swati Sahu      Sales
+   Karan Joshi    Isha Kapoor Operations
+   Karan Joshi   Mohit Bansal Operations
+    Meera Nair     Nitin Garg         IT
+  Vivek Saxena    Divya Reddy         HR
+    Aditi Bose    Akash Dubey    Finance
+   Varun Malik     Swati Sahu      Sales
+   Isha Kapoor   Mohit Bansal Operations
+
+Enter SQL Query: SELECT name, salary FROM employees WHERE salary > (SELECT AVG(salary) FROM employees);
+        name  salary
+ Priya Singh   86000
+  Neha Gupta   80000
+Vikash Yadav   57500
+   Rohit Das   71000
+ Arjun Mehta   79000
+ Kavita Jain   82000
+Deepak Sinha   61500
+    Riya Sen   67000
+ Karan Joshi   78000
+Vivek Saxena   85000
+ Varun Malik   71500
+ Akash Dubey   71000
+
+Enter SQL Query: SELECT name, salary FROM employees WHERE salary = (SELECT MAX(salary) FROM employees);
+       name  salary
+Priya Singh   86000
+
+Enter SQL Query:
+Error: 'NoneType' object is not iterable
+
+Enter SQL Query:
+Error: 'NoneType' object is not iterable
+
+Enter SQL Query: SELECT name, salary, AVG(salary) OVER() AS avg_salary FROM employees;
+          name  salary   avg_salary
+  Rahul Sharma   35500 54583.333333
+   Priya Singh   86000 54583.333333
+    Amit Verma   52500 54583.333333
+    Neha Gupta   80000 54583.333333
+    Ravi Kumar   43000 54583.333333
+ Anjali Mishra   37500 54583.333333
+  Vikash Yadav   57500 54583.333333
+  Prince Kumar   40500 54583.333333
+   Sneha Patel   29000 54583.333333
+     Rohit Das   71000 54583.333333
+     Pooja Roy   48500 54583.333333
+   Arjun Mehta   79000 54583.333333
+   Kavita Jain   82000 54583.333333
+  Deepak Sinha   61500 54583.333333
+   Simran Kaur   50500 54583.333333
+   Manish Shah   52500 54583.333333
+      Riya Sen   67000 54583.333333
+Saurabh Pandey   27000 54583.333333
+     Nisha Rao   37500 54583.333333
+   Karan Joshi   78000 54583.333333
+    Meera Nair   37500 54583.333333
+  Vivek Saxena   85000 54583.333333
+    Aditi Bose   40000 54583.333333
+   Varun Malik   71500 54583.333333
+   Isha Kapoor   34000 54583.333333
+    Nitin Garg   33500 54583.333333
+   Divya Reddy   54000 54583.333333
+   Akash Dubey   71000 54583.333333
+    Swati Sahu   49500 54583.333333
+  Mohit Bansal   45500 54583.333333
+
+Enter SQL Query: SELECT name, department, salary, AVG(salary) OVER(PARTITION BY department) AS dept_avg FROM employees;
+          name department  salary     dept_avg
+    Amit Verma    Finance   52500 52166.666667
+  Prince Kumar    Finance   40500 52166.666667
+   Kavita Jain    Finance   82000 52166.666667
+Saurabh Pandey    Finance   27000 52166.666667
+    Aditi Bose    Finance   40000 52166.666667
+   Akash Dubey    Finance   71000 52166.666667
+   Priya Singh         HR   86000 71416.666667
+  Vikash Yadav         HR   57500 71416.666667
+   Arjun Mehta         HR   79000 71416.666667
+      Riya Sen         HR   67000 71416.666667
+  Vivek Saxena         HR   85000 71416.666667
+   Divya Reddy         HR   54000 71416.666667
+  Rahul Sharma         IT   35500 40833.333333
+ Anjali Mishra         IT   37500 40833.333333
+     Pooja Roy         IT   48500 40833.333333
+   Manish Shah         IT   52500 40833.333333
+    Meera Nair         IT   37500 40833.333333
+    Nitin Garg         IT   33500 40833.333333
+    Ravi Kumar Operations   43000 53666.666667
+     Rohit Das Operations   71000 53666.666667
+   Simran Kaur Operations   50500 53666.666667
+   Karan Joshi Operations   78000 53666.666667
+   Isha Kapoor Operations   34000 53666.666667
+  Mohit Bansal Operations   45500 53666.666667
+    Neha Gupta      Sales   80000 54833.333333
+   Sneha Patel      Sales   29000 54833.333333
+  Deepak Sinha      Sales   61500 54833.333333
+     Nisha Rao      Sales   37500 54833.333333
+   Varun Malik      Sales   71500 54833.333333
+    Swati Sahu      Sales   49500 54833.333333
+
+Enter SQL Query: SELECT name, salary, ROW_NUMBER() OVER(ORDER BY salary DESC) AS row_num FROM employees;
+          name  salary  row_num
+   Priya Singh   86000        1
+  Vivek Saxena   85000        2
+   Kavita Jain   82000        3
+    Neha Gupta   80000        4
+   Arjun Mehta   79000        5
+   Karan Joshi   78000        6
+   Varun Malik   71500        7
+     Rohit Das   71000        8
+   Akash Dubey   71000        9
+      Riya Sen   67000       10
+  Deepak Sinha   61500       11
+  Vikash Yadav   57500       12
+   Divya Reddy   54000       13
+    Amit Verma   52500       14
+   Manish Shah   52500       15
+   Simran Kaur   50500       16
+    Swati Sahu   49500       17
+     Pooja Roy   48500       18
+  Mohit Bansal   45500       19
+    Ravi Kumar   43000       20
+  Prince Kumar   40500       21
+    Aditi Bose   40000       22
+ Anjali Mishra   37500       23
+     Nisha Rao   37500       24
+    Meera Nair   37500       25
+  Rahul Sharma   35500       26
+   Isha Kapoor   34000       27
+    Nitin Garg   33500       28
+   Sneha Patel   29000       29
+Saurabh Pandey   27000       30
+
+Enter SQL Query: SELECT name, salary, RANK() OVER(ORDER BY salary DESC) AS salary_rank FROM employees;
+          name  salary  salary_rank
+   Priya Singh   86000            1
+  Vivek Saxena   85000            2
+   Kavita Jain   82000            3
+    Neha Gupta   80000            4
+   Arjun Mehta   79000            5
+   Karan Joshi   78000            6
+   Varun Malik   71500            7
+     Rohit Das   71000            8
+   Akash Dubey   71000            8
+      Riya Sen   67000           10
+  Deepak Sinha   61500           11
+  Vikash Yadav   57500           12
+   Divya Reddy   54000           13
+    Amit Verma   52500           14
+   Manish Shah   52500           14
+   Simran Kaur   50500           16
+    Swati Sahu   49500           17
+     Pooja Roy   48500           18
+  Mohit Bansal   45500           19
+    Ravi Kumar   43000           20
+  Prince Kumar   40500           21
+    Aditi Bose   40000           22
+ Anjali Mishra   37500           23
+     Nisha Rao   37500           23
+    Meera Nair   37500           23
+  Rahul Sharma   35500           26
+   Isha Kapoor   34000           27
+    Nitin Garg   33500           28
+   Sneha Patel   29000           29
+Saurabh Pandey   27000           30
+
+Enter SQL Query: SELECT name, salary, DENSE_RANK() OVER(ORDER BY salary DESC) AS salary_rank FROM employees;
+          name  salary  salary_rank
+   Priya Singh   86000            1
+  Vivek Saxena   85000            2
+   Kavita Jain   82000            3
+    Neha Gupta   80000            4
+   Arjun Mehta   79000            5
+   Karan Joshi   78000            6
+   Varun Malik   71500            7
+     Rohit Das   71000            8
+   Akash Dubey   71000            8
+      Riya Sen   67000            9
+  Deepak Sinha   61500           10
+  Vikash Yadav   57500           11
+   Divya Reddy   54000           12
+    Amit Verma   52500           13
+   Manish Shah   52500           13
+   Simran Kaur   50500           14
+    Swati Sahu   49500           15
+     Pooja Roy   48500           16
+  Mohit Bansal   45500           17
+    Ravi Kumar   43000           18
+  Prince Kumar   40500           19
+    Aditi Bose   40000           20
+ Anjali Mishra   37500           21
+     Nisha Rao   37500           21
+    Meera Nair   37500           21
+  Rahul Sharma   35500           22
+   Isha Kapoor   34000           23
+    Nitin Garg   33500           24
+   Sneha Patel   29000           25
+Saurabh Pandey   27000           26
+
+Enter SQL Query: SELECT name, salary, DENSE_RANK() OVER(ORDER BY salary DESC) AS salary_rank FROM employees;
+          name  salary  salary_rank
+   Priya Singh   86000            1
+  Vivek Saxena   85000            2
+   Kavita Jain   82000            3
+    Neha Gupta   80000            4
+   Arjun Mehta   79000            5
+   Karan Joshi   78000            6
+   Varun Malik   71500            7
+     Rohit Das   71000            8
+   Akash Dubey   71000            8
+      Riya Sen   67000            9
+  Deepak Sinha   61500           10
+  Vikash Yadav   57500           11
+   Divya Reddy   54000           12
+    Amit Verma   52500           13
+   Manish Shah   52500           13
+   Simran Kaur   50500           14
+    Swati Sahu   49500           15
+     Pooja Roy   48500           16
+  Mohit Bansal   45500           17
+    Ravi Kumar   43000           18
+  Prince Kumar   40500           19
+    Aditi Bose   40000           20
+ Anjali Mishra   37500           21
+     Nisha Rao   37500           21
+    Meera Nair   37500           21
+  Rahul Sharma   35500           22
+   Isha Kapoor   34000           23
+    Nitin Garg   33500           24
+   Sneha Patel   29000           25
+Saurabh Pandey   27000           26
+
+Enter SQL Query: SELECT name, department, salary, DENSE_RANK() OVER(PARTITION BY department ORDER BY salary DESC) AS dept_rank FROM employees;
+          name department  salary  dept_rank
+   Kavita Jain    Finance   82000          1
+   Akash Dubey    Finance   71000          2
+    Amit Verma    Finance   52500          3
+  Prince Kumar    Finance   40500          4
+    Aditi Bose    Finance   40000          5
+Saurabh Pandey    Finance   27000          6
+   Priya Singh         HR   86000          1
+  Vivek Saxena         HR   85000          2
+   Arjun Mehta         HR   79000          3
+      Riya Sen         HR   67000          4
+  Vikash Yadav         HR   57500          5
+   Divya Reddy         HR   54000          6
+   Manish Shah         IT   52500          1
+     Pooja Roy         IT   48500          2
+ Anjali Mishra         IT   37500          3
+    Meera Nair         IT   37500          3
+  Rahul Sharma         IT   35500          4
+    Nitin Garg         IT   33500          5
+   Karan Joshi Operations   78000          1
+     Rohit Das Operations   71000          2
+   Simran Kaur Operations   50500          3
+  Mohit Bansal Operations   45500          4
+    Ravi Kumar Operations   43000          5
+   Isha Kapoor Operations   34000          6
+    Neha Gupta      Sales   80000          1
+   Varun Malik      Sales   71500          2
+  Deepak Sinha      Sales   61500          3
+    Swati Sahu      Sales   49500          4
+     Nisha Rao      Sales   37500          5
+   Sneha Patel      Sales   29000          6
+
+Enter SQL Query: SELECT name, salary, NTILE(4) OVER(ORDER BY salary DESC) AS salary_group FROM employees;
+          name  salary  salary_group
+   Priya Singh   86000             1
+  Vivek Saxena   85000             1
+   Kavita Jain   82000             1
+    Neha Gupta   80000             1
+   Arjun Mehta   79000             1
+   Karan Joshi   78000             1
+   Varun Malik   71500             1
+     Rohit Das   71000             1
+   Akash Dubey   71000             2
+      Riya Sen   67000             2
+  Deepak Sinha   61500             2
+  Vikash Yadav   57500             2
+   Divya Reddy   54000             2
+    Amit Verma   52500             2
+   Manish Shah   52500             2
+   Simran Kaur   50500             2
+    Swati Sahu   49500             3
+     Pooja Roy   48500             3
+  Mohit Bansal   45500             3
+    Ravi Kumar   43000             3
+  Prince Kumar   40500             3
+    Aditi Bose   40000             3
+ Anjali Mishra   37500             3
+     Nisha Rao   37500             4
+    Meera Nair   37500             4
+  Rahul Sharma   35500             4
+   Isha Kapoor   34000             4
+    Nitin Garg   33500             4
+   Sneha Patel   29000             4
+Saurabh Pandey   27000             4
+
+Enter SQL Query: SELECT name, salary, LAG(salary) OVER(ORDER BY id) AS previous_salary FROM employees;
+          name  salary  previous_salary
+  Rahul Sharma   35500              NaN
+   Priya Singh   86000          35500.0
+    Amit Verma   52500          86000.0
+    Neha Gupta   80000          52500.0
+    Ravi Kumar   43000          80000.0
+ Anjali Mishra   37500          43000.0
+  Vikash Yadav   57500          37500.0
+  Prince Kumar   40500          57500.0
+   Sneha Patel   29000          40500.0
+     Rohit Das   71000          29000.0
+     Pooja Roy   48500          71000.0
+   Arjun Mehta   79000          48500.0
+   Kavita Jain   82000          79000.0
+  Deepak Sinha   61500          82000.0
+   Simran Kaur   50500          61500.0
+   Manish Shah   52500          50500.0
+      Riya Sen   67000          52500.0
+Saurabh Pandey   27000          67000.0
+     Nisha Rao   37500          27000.0
+   Karan Joshi   78000          37500.0
+    Meera Nair   37500          78000.0
+  Vivek Saxena   85000          37500.0
+    Aditi Bose   40000          85000.0
+   Varun Malik   71500          40000.0
+   Isha Kapoor   34000          71500.0
+    Nitin Garg   33500          34000.0
+   Divya Reddy   54000          33500.0
+   Akash Dubey   71000          54000.0
+    Swati Sahu   49500          71000.0
+  Mohit Bansal   45500          49500.0
+
+Enter SQL Query: SELECT name, salary, LEAD(salary) OVER(ORDER BY id) AS next_salary FROM employees;
+          name  salary  next_salary
+  Rahul Sharma   35500      86000.0
+   Priya Singh   86000      52500.0
+    Amit Verma   52500      80000.0
+    Neha Gupta   80000      43000.0
+    Ravi Kumar   43000      37500.0
+ Anjali Mishra   37500      57500.0
+  Vikash Yadav   57500      40500.0
+  Prince Kumar   40500      29000.0
+   Sneha Patel   29000      71000.0
+     Rohit Das   71000      48500.0
+     Pooja Roy   48500      79000.0
+   Arjun Mehta   79000      82000.0
+   Kavita Jain   82000      61500.0
+  Deepak Sinha   61500      50500.0
+   Simran Kaur   50500      52500.0
+   Manish Shah   52500      67000.0
+      Riya Sen   67000      27000.0
+Saurabh Pandey   27000      37500.0
+     Nisha Rao   37500      78000.0
+   Karan Joshi   78000      37500.0
+    Meera Nair   37500      85000.0
+  Vivek Saxena   85000      40000.0
+    Aditi Bose   40000      71500.0
+   Varun Malik   71500      34000.0
+   Isha Kapoor   34000      33500.0
+    Nitin Garg   33500      54000.0
+   Divya Reddy   54000      71000.0
+   Akash Dubey   71000      49500.0
+    Swati Sahu   49500      45500.0
+  Mohit Bansal   45500          NaN
+
+Enter SQL Query: SELECT name, department, salary, SUM(salary) OVER(PARTITION BY department) AS total_dept_salary FROM employees;
+          name department  salary  total_dept_salary
+    Amit Verma    Finance   52500             313000
+  Prince Kumar    Finance   40500             313000
+   Kavita Jain    Finance   82000             313000
+Saurabh Pandey    Finance   27000             313000
+    Aditi Bose    Finance   40000             313000
+   Akash Dubey    Finance   71000             313000
+   Priya Singh         HR   86000             428500
+  Vikash Yadav         HR   57500             428500
+   Arjun Mehta         HR   79000             428500
+      Riya Sen         HR   67000             428500
+  Vivek Saxena         HR   85000             428500
+   Divya Reddy         HR   54000             428500
+  Rahul Sharma         IT   35500             245000
+ Anjali Mishra         IT   37500             245000
+     Pooja Roy         IT   48500             245000
+   Manish Shah         IT   52500             245000
+    Meera Nair         IT   37500             245000
+    Nitin Garg         IT   33500             245000
+    Ravi Kumar Operations   43000             322000
+     Rohit Das Operations   71000             322000
+   Simran Kaur Operations   50500             322000
+   Karan Joshi Operations   78000             322000
+   Isha Kapoor Operations   34000             322000
+  Mohit Bansal Operations   45500             322000
+    Neha Gupta      Sales   80000             329000
+   Sneha Patel      Sales   29000             329000
+  Deepak Sinha      Sales   61500             329000
+     Nisha Rao      Sales   37500             329000
+   Varun Malik      Sales   71500             329000
+    Swati Sahu      Sales   49500             329000
+
+Enter SQL Query: SELECT name, department, COUNT(*) OVER(PARTITION BY department) AS dept_employees FROM employees;
+          name department  dept_employees
+    Amit Verma    Finance               6
+  Prince Kumar    Finance               6
+   Kavita Jain    Finance               6
+Saurabh Pandey    Finance               6
+    Aditi Bose    Finance               6
+   Akash Dubey    Finance               6
+   Priya Singh         HR               6
+  Vikash Yadav         HR               6
+   Arjun Mehta         HR               6
+      Riya Sen         HR               6
+  Vivek Saxena         HR               6
+   Divya Reddy         HR               6
+  Rahul Sharma         IT               6
+ Anjali Mishra         IT               6
+     Pooja Roy         IT               6
+   Manish Shah         IT               6
+    Meera Nair         IT               6
+    Nitin Garg         IT               6
+    Ravi Kumar Operations               6
+     Rohit Das Operations               6
+   Simran Kaur Operations               6
+   Karan Joshi Operations               6
+   Isha Kapoor Operations               6
+  Mohit Bansal Operations               6
+    Neha Gupta      Sales               6
+   Sneha Patel      Sales               6
+  Deepak Sinha      Sales               6
+     Nisha Rao      Sales               6
+   Varun Malik      Sales               6
+    Swati Sahu      Sales               6
+
+Enter SQL Query: SELECT name, department, salary, MAX(salary) OVER(PARTITION BY department) AS highest_salary, MIN(salary) OVER(PARTITION BY department) AS lowest_salary FROM employees;
+          name department  salary  highest_salary  lowest_salary
+    Amit Verma    Finance   52500           82000          27000
+  Prince Kumar    Finance   40500           82000          27000
+   Kavita Jain    Finance   82000           82000          27000
+Saurabh Pandey    Finance   27000           82000          27000
+    Aditi Bose    Finance   40000           82000          27000
+   Akash Dubey    Finance   71000           82000          27000
+   Priya Singh         HR   86000           86000          54000
+  Vikash Yadav         HR   57500           86000          54000
+   Arjun Mehta         HR   79000           86000          54000
+      Riya Sen         HR   67000           86000          54000
+  Vivek Saxena         HR   85000           86000          54000
+   Divya Reddy         HR   54000           86000          54000
+  Rahul Sharma         IT   35500           52500          33500
+ Anjali Mishra         IT   37500           52500          33500
+     Pooja Roy         IT   48500           52500          33500
+   Manish Shah         IT   52500           52500          33500
+    Meera Nair         IT   37500           52500          33500
+    Nitin Garg         IT   33500           52500          33500
+    Ravi Kumar Operations   43000           78000          34000
+     Rohit Das Operations   71000           78000          34000
+   Simran Kaur Operations   50500           78000          34000
+   Karan Joshi Operations   78000           78000          34000
+   Isha Kapoor Operations   34000           78000          34000
+  Mohit Bansal Operations   45500           78000          34000
+    Neha Gupta      Sales   80000           80000          29000
+   Sneha Patel      Sales   29000           80000          29000
+  Deepak Sinha      Sales   61500           80000          29000
+     Nisha Rao      Sales   37500           80000          29000
+   Varun Malik      Sales   71500           80000          29000
+    Swati Sahu      Sales   49500           80000          29000
+
+Enter SQL Query:
